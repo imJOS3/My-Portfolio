@@ -3,6 +3,7 @@ import { SiHtml5, SiJavascript, SiGooglecloud, SiCisco } from "react-icons/si";
 import htmlJavascript from "../../assets/certificates/DISEÑAR_PÁGINAS _WEB_CON_HTML_Y_JAVASCRIP_certificado.pdf";
 import javaBasico from "../../assets/certificates/FUNDAMENTOS BASICOS EN PROGRAMACIÓN JAVA.pdf";
 import javaOracle from "../../assets/certificates/Java-oaracle_certificado.pdf";
+import { trackEvent } from "../../lib/track";
 
 type Certificate = {
     title: string;
@@ -76,6 +77,7 @@ const Certificates = () => {
                             href={cert.link ?? cert.pdf}
                             target="_blank"
                             rel="noopener noreferrer"
+                            onClick={() => trackEvent("certificate_click", { certificate_name: cert.title })}
                             className="themed-surface flex items-center gap-3 rounded-2xl px-3 py-3 transition hover:border-[var(--surface-border-hover)] sm:gap-4 sm:px-5"
                         >
                             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[var(--pill-bg)] text-xl">

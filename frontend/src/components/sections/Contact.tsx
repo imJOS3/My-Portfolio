@@ -3,8 +3,9 @@ import { FaGithub, FaLinkedin, FaInstagram, FaFacebook, FaEnvelope, FaWhatsapp }
 import ProfileImage from "../../assets/pfpPorfolioCartoon.png";
 import { attributionToEventProps, getLastAttribution } from "../../lib/attribution";
 import BuiltWith from "./BuiltWith";
+import { trackEvent } from "../../lib/track";
 
-const EMAIL = "josebenjuema2005@gmail.com";
+const EMAIL = "josebenjumea2005@gmail.com";
 const WHATSAPP_URL =
   "https://wa.me/573182893475?text=" +
   encodeURIComponent("Hi Jose, I saw your portfolio and wanted to get in touch.");
@@ -12,7 +13,7 @@ const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent("Hello from your po
 
 const socials = [
   { id: "github-link", href: "https://github.com/imJOS3", icon: FaGithub, label: "GitHub" },
-  { id: "linkedin-link", href: "https://www.linkedin.com/in/jose-benjumea-5167b8271/", icon: FaLinkedin, label: "LinkedIn" },
+  { id: "linkedin-link", href: "https://www.linkedin.com/in/jose-benjumea-dev/", icon: FaLinkedin, label: "LinkedIn" },
   { id: "instagram-link", href: "https://instagram.com/injo.se", icon: FaInstagram, label: "Instagram" },
   { id: "facebook-link", href: "https://www.facebook.com/josenakgamer", icon: FaFacebook, label: "Facebook" },
 ];
@@ -67,17 +68,22 @@ const Contact = () => {
             Let's talk
           </h2>
           <p className="mt-2 max-w-md text-sm themed-text-secondary">
-            Open to internships and junior roles. Bogotá D.C, Colombia.
+            Open to Software Engineer and Full Stack Developer roles — remote or in Bogotá D.C., Colombia.
           </p>
 
           <div className="mt-5 space-y-1.5 text-sm">
             <a
               href={MAILTO}
+              onClick={() => trackEvent("email_click", { page_section: "Contact" })}
               className="block themed-text-primary hover:underline"
             >
               {EMAIL}
             </a>
-            <a href="tel:+573182893475" className="block themed-text-secondary hover:underline">
+            <a
+              href="tel:+573182893475"
+              onClick={() => trackEvent("phone_click", { page_section: "Contact" })}
+              className="block themed-text-secondary hover:underline"
+            >
               +57 318 289 3475
             </a>
           </div>
@@ -90,7 +96,10 @@ const Contact = () => {
                     id="contact-email"
                     href={MAILTO}
                     className="themed-btn-gradient inline-flex items-center gap-2 px-4 py-2.5 text-sm font-bold"
-                    onClick={() => trackContact("Write me — Email")}
+                    onClick={() => {
+                      trackContact("Write me — Email");
+                      trackEvent("email_click", { page_section: "Contact" });
+                    }}
                   >
                     <FaEnvelope />
                     Email
@@ -101,7 +110,10 @@ const Contact = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-[var(--surface-solid)] px-4 py-2.5 text-sm font-bold themed-text-primary transition hover:text-[var(--accent-cyan)]"
-                    onClick={() => trackContact("Write me — WhatsApp")}
+                    onClick={() => {
+                      trackContact("Write me — WhatsApp");
+                      trackEvent("whatsapp_click", { page_section: "Contact" });
+                    }}
                   >
                     <FaWhatsapp />
                     WhatsApp
@@ -132,6 +144,11 @@ const Contact = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
+                  onClick={() => {
+                    if (label === "GitHub") trackEvent("github_click", { link_target: "profile", page_section: "Contact" });
+                    else if (label === "LinkedIn") trackEvent("linkedin_click", { page_section: "Contact" });
+                    else trackEvent("social_click", { network: label.toLowerCase(), page_section: "Contact" });
+                  }}
                   className="text-lg themed-text-muted transition hover:text-[var(--accent-cyan)]"
                 >
                   <Icon />

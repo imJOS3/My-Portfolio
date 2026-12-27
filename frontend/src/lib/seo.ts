@@ -3,9 +3,9 @@ import { getHobby, resolveHobbyItemId } from "../data/hobbies";
 
 export const SITE_URL = "https://josebenjumea.dev";
 export const SITE_NAME = "Jose Benjumea";
-export const DEFAULT_TITLE = "Jose Benjumea | Software Engineering student — josebenjumea.dev";
+export const DEFAULT_TITLE = "Jose Benjumea | Software Engineer & Full Stack Developer — josebenjumea.dev";
 export const DEFAULT_DESCRIPTION =
-  "Portfolio of Jose Benjumea (josebenjumea.dev). Software Engineering student in Bogotá, fullstack with a backend focus. React, Node.js, Java, Spring Boot. Open to internships.";
+  "Portfolio of Jose Benjumea (josebenjumea.dev). Software Engineer and full stack developer in Bogotá, Colombia, with a backend focus. React, TypeScript, Node.js, Java, Spring Boot, Python and Azure. Open to Software Engineer roles, remote or in Bogotá.";
 export const DEFAULT_IMAGE = `${SITE_URL}/og.png`;
 
 export type SeoPayload = {
@@ -33,10 +33,10 @@ const HOME_GRAPH = [
     alternateName: ["José Benjumea", "imJOS3"],
     url: SITE_URL,
     image: DEFAULT_IMAGE,
-    jobTitle: "Software Engineering student",
+    jobTitle: "Software Engineer",
     description:
-      "Software Engineering student at Universidad Manuela Beltrán in Bogotá. Fullstack developer focused on backend systems, APIs, and real products.",
-    email: "mailto:josebenjuema2005@gmail.com",
+      "Software Engineer and full stack developer based in Bogotá, Colombia. Focused on backend systems, APIs, automation and real products.",
+    email: "mailto:josebenjumea2005@gmail.com",
     telephone: "+573182893475",
     address: {
       "@type": "PostalAddress",
@@ -55,10 +55,12 @@ const HOME_GRAPH = [
       "TypeScript",
       "PostgreSQL",
       "Docker",
+      "Python",
+      "Microsoft Azure",
     ],
     sameAs: [
       "https://github.com/imJOS3",
-      "https://www.linkedin.com/in/jose-benjumea-5167b8271/",
+      "https://www.linkedin.com/in/jose-benjumea-dev/",
     ],
   },
 ];
@@ -95,7 +97,7 @@ export function resolveSeo(pathname: string): SeoPayload {
     return {
       title: "FAQs | Jose Benjumea — Recruiter checklist",
       description:
-        "Recruiter FAQs for Jose Benjumea: age, availability, languages, stack, location in Bogotá, and how to contact josebenjumea.dev.",
+        "Recruiter FAQs for Jose Benjumea, Software Engineer: availability, experience, languages, stack, location in Bogotá, and how to get in touch.",
       path: "/faq",
       jsonLd: FAQ_JSON_LD,
     };

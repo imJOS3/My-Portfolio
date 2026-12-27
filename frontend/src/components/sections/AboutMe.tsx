@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
 import ProfileImage from "../../assets/pfpPortfolio.png";
 import CurriculumPDF from "../../assets/curriculum/JoseBenjumeaCV.pdf";
+import { trackEvent } from "../../lib/track";
 
 const facts = [
     { label: "Based in", value: "Bogotá" },
     { label: "University", value: "Manuela Beltrán" },
-    { label: "Status", value: "Internship" },
+    { label: "Status", value: "Open to work" },
 ];
 
 const AboutMe = () => {
@@ -22,7 +23,7 @@ const AboutMe = () => {
                             className="aspect-[3/4] w-full rounded-xl object-cover"
                         />
                         <p className="hidden px-1 py-2 text-center font-mono text-[11px] themed-text-muted lg:block">
-                            jose · final semesters
+                            jose · software engineer
                         </p>
                     </div>
                 </div>
@@ -30,14 +31,16 @@ const AboutMe = () => {
                 <div className="min-w-0">
                     <p className="section-kicker">03 — About</p>
                     <h2 className="themed-headline text-[clamp(1.25rem,3vw,2.2rem)] font-extrabold">
-                        Engineer in the making
+                        Software engineer
                     </h2>
                     <p className="mt-2 text-xs leading-relaxed themed-text-secondary sm:text-sm">
                         I'm <strong className="themed-text-primary">Jose Benjumea</strong>, a Software
-                        Engineering student in my final semesters. I was born and raised in
-                        Barranquilla and I live in Bogotá. I build fullstack products with a backend
-                        focus — APIs, data models, and systems that hold up outside the classroom.
-                        Main stack: React, Node.js, Java, and Spring Boot.
+                        Engineer and full stack developer. I was born and raised in Barranquilla and
+                        I live in Bogotá. At Compensar I build Python automations, automated tests and
+                        solutions on Microsoft Azure; before that I worked in technical support for
+                        Vodafone at Konecta. I build full stack products with a backend focus — APIs,
+                        data models, and systems that hold up in production. Main stack: React,
+                        TypeScript, Node.js, Java, Spring Boot and Python.
                     </p>
                 </div>
             </div>
@@ -58,6 +61,7 @@ const AboutMe = () => {
                     href={CurriculumPDF}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackEvent("cv_download", { cv_language: "en", page_section: "About" })}
                     className="themed-btn-gradient rounded-xl px-4 py-2 text-xs font-semibold sm:text-sm"
                 >
                     Open CV

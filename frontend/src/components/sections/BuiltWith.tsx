@@ -1,3 +1,5 @@
+import { trackEvent } from "../../lib/track";
+
 const stack = ["React", "TypeScript", "Vite", "Tailwind", "React Router", "Vercel"];
 
 const BuiltWith = () => {
@@ -18,6 +20,7 @@ const BuiltWith = () => {
           href="https://github.com/imJOS3/My-Portfolio"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackEvent("github_click", { link_target: "portfolio_source", page_section: "Footer" })}
           className="transition hover:text-[var(--text-label)]"
         >
           Source
