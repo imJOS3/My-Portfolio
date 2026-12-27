@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { FaGithub, FaLinkedin, FaInstagram, FaFacebook, FaEnvelope, FaWhatsapp } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp } from "react-icons/fa";
 import ProfileImage from "../../assets/pfpPorfolioCartoon.png";
 import { attributionToEventProps, getLastAttribution } from "../../lib/attribution";
 import BuiltWith from "./BuiltWith";
@@ -14,8 +14,6 @@ const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent("Hello from your po
 const socials = [
   { id: "github-link", href: "https://github.com/imJOS3", icon: FaGithub, label: "GitHub" },
   { id: "linkedin-link", href: "https://www.linkedin.com/in/jose-benjumea-dev/", icon: FaLinkedin, label: "LinkedIn" },
-  { id: "instagram-link", href: "https://instagram.com/injo.se", icon: FaInstagram, label: "Instagram" },
-  { id: "facebook-link", href: "https://www.facebook.com/josenakgamer", icon: FaFacebook, label: "Facebook" },
 ];
 
 const trackContact = (buttonName: string) => {

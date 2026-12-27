@@ -77,8 +77,8 @@ export function GamesVault({ archive }: { archive: HobbyArchive }) {
           </div>
         )}
 
-        <div className="grid min-h-0 flex-1 grid-cols-1 gap-3 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-stretch md:gap-5">
-          <div className="relative mx-auto flex h-[min(42vh,17.5rem)] w-full max-w-[13.5rem] items-center justify-center md:h-full md:max-w-none">
+        <div className="grid min-h-0 flex-1 grid-cols-1 gap-3 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:grid-rows-[minmax(0,1fr)] md:items-stretch md:gap-5">
+          <div className="relative mx-auto flex h-[min(42vh,17.5rem)] w-full max-w-[13.5rem] items-center justify-center md:h-full md:max-w-none md:min-h-0">
             <button
               type="button"
               onClick={() => step(-1)}
@@ -97,7 +97,7 @@ export function GamesVault({ archive }: { archive: HobbyArchive }) {
                 className="relative h-full overflow-hidden rounded-2xl border border-cyan-400/35 shadow-2xl"
                 style={item.fit === "contain" ? { background: item.posterBg ?? "#05010f" } : undefined}
               >
-                <PosterImg item={item} className="h-full w-full" padded />
+                <PosterImg item={item} className="absolute inset-0 h-full w-full" padded />
                 <div className="hobby-scanlines pointer-events-none absolute inset-0 opacity-40 mix-blend-overlay" />
                 <span className="pointer-events-none absolute left-2 top-2 h-4 w-4 border-l-2 border-t-2 border-cyan-300/90" />
                 <span className="pointer-events-none absolute right-2 top-2 h-4 w-4 border-r-2 border-t-2 border-fuchsia-300/90" />
