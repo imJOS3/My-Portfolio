@@ -16,7 +16,7 @@ const Home = () => {
   useEffect(() => {
     const fullText1 = "Hello world!";
     const fullText2 = "I'm Jose Benjumea";
-    const fullText3 = "Software Engineering student";
+    const fullText3 = "Software Engineer · Full Stack Developer";
 
     let index1 = 0;
     const typing1 = setInterval(() => {
@@ -67,7 +67,7 @@ const Home = () => {
         <div>
           <div className="mb-4 inline-flex items-center gap-2 rounded-full themed-surface px-3 py-1">
             <span className="status-live h-2 w-2 rounded-full bg-[var(--accent-cyan)]" />
-            <span className="section-kicker !tracking-[0.16em]">Open to internships</span>
+            <span className="section-kicker !tracking-[0.16em]">Open to Software Engineer roles</span>
           </div>
 
           <p className="section-kicker mb-2">01 — Home</p>
@@ -94,7 +94,7 @@ const Home = () => {
             }`}
           >
             <p className="max-w-xl text-sm themed-text-muted sm:text-base">
-              Fullstack developer focused on backend and real-world systems.
+              Full stack developer focused on backend, APIs and real-world systems. Currently building Python automations, tests and Azure solutions at Compensar.
             </p>
 
             <div className="mt-4 flex flex-wrap gap-2">
@@ -146,7 +146,7 @@ const Home = () => {
             <div>
               <span className="themed-text-label">$ </span>status --now
             </div>
-            <div className="themed-glow-text">open_to_internships ✓</div>
+            <div className="themed-glow-text">open_to_work ✓</div>
             <div>
               <span className="themed-text-label">$ </span>
               <span className="typing-caret" />

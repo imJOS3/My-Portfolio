@@ -9,13 +9,13 @@ export const FAQS: Faq[] = [
     id: "age",
     question: "How old are you?",
     answer:
-      "I was born in 2005, so I'm 20–21. I'm a Software Engineering student in my final semesters at Universidad Manuela Beltrán.",
+      "I was born in 2005, so I'm 21. I'm a Software Engineer working with Python, Azure and full stack web development, based in Bogotá.",
   },
   {
     id: "availability",
     question: "What's your availability? When can you start?",
     answer:
-      "I'm open to internships and junior roles now. We can agree on a start date quickly. I still have university classes, so hours can be full-time or part-time depending on the role — happy to align a schedule in the first conversation.",
+      "I'm open to Software Engineer and Full Stack Developer roles now, and we can agree on a start date quickly. Happy to align schedule and start date in the first conversation.",
   },
   {
     id: "languages",
@@ -27,19 +27,19 @@ export const FAQS: Faq[] = [
     id: "location",
     question: "Where are you based? Remote, hybrid, or on-site?",
     answer:
-      "I live in Bogotá, Colombia (born and raised in Barranquilla). I'm open to remote, hybrid, or on-site work in Bogotá. For roles outside the city, remote is the best fit unless we talk about relocation.",
+      "I live in Bogotá, Colombia (born and raised in Barranquilla). Remote is my preferred setup, and I'm also open to hybrid or on-site work in Bogotá. For roles outside the city, remote is the best fit.",
   },
   {
     id: "role-type",
-    question: "Are you looking for an internship or a full-time job?",
+    question: "What kind of role are you looking for?",
     answer:
-      "Both, as long as I can keep finishing my degree. Internships and junior roles are the priority. I'm looking for a team where I can ship real product work — APIs, data models, and fullstack features — not only classroom exercises.",
+      "A full-time Software Engineer, Full Stack or Backend Developer role, remote or in Bogotá. I'm looking for a team where I can ship real product work — APIs, data models, automation and full stack features — and keep growing as an engineer.",
   },
   {
     id: "education",
-    question: "What do you study, and where?",
+    question: "What's your education?",
     answer:
-      "Software Engineering at Universidad Manuela Beltrán in Bogotá. I'm in my final semesters. Alongside the degree I've taken courses from SENA, Oracle, Google Cloud, and Cisco (including Ethical Hacker).",
+      "Software Engineering at Universidad Manuela Beltrán in Bogotá (expected graduation 2027). I also hold certifications from Cisco (Ethical Hacker), Google Cloud (Computing Foundations), Oracle (Java Foundations) and SENA.",
   },
   {
     id: "focus",
@@ -51,25 +51,25 @@ export const FAQS: Faq[] = [
     id: "experience",
     question: "Do you have professional work experience?",
     answer:
-      "I don't have a corporate job yet — that's why I'm looking for an internship or junior role. I do have shipped personal and academic products: EcoTurismo (bookings + PostgreSQL), Old West (appointments), Bingo Online (realtime with Socket.io), plus work-in-progress SaaS and Java/Spring projects. GitHub has the code.",
+      "Yes. At Compensar (since November 2026) I build Python automations, automated tests and solutions on Microsoft Azure. Before that, from January to October 2026, I worked in technical support for Vodafone at Konecta, handling incidents under SLAs. I've also shipped full stack products: EcoTurismo (bookings + PostgreSQL), Old West (appointments), Bingo Online (realtime with Socket.io) and NexusFlow. GitHub has the code.",
   },
   {
     id: "stack",
     question: "What's your main stack?",
     answer:
-      "Java and Spring Boot, Node.js and Express, React and TypeScript, PostgreSQL, Docker, and Git. I also work with MySQL, Oracle, Python, and Linux. AWS and GCP are at a foundations level (Google Cloud Computing Foundations badge on Credly).",
+      "React, Next.js and TypeScript on the frontend; Node.js, NestJS, Java/Spring Boot and Python on the backend; PostgreSQL and MySQL; Docker, Git and Microsoft Azure. GCP at a foundations level (Google Cloud Computing Foundations badge on Credly).",
   },
   {
     id: "work-auth",
     question: "Are you authorized to work in Colombia?",
     answer:
-      "Yes. I'm a Colombian student based in Bogotá, available for internships and junior contracts under Colombian labor rules. I don't need visa sponsorship for local roles.",
+      "Yes. I'm Colombian and based in Bogotá, so I can work under any Colombian contract type, and as a contractor for remote international roles. I don't need visa sponsorship for local roles.",
   },
   {
     id: "contact",
     question: "How should I contact you?",
     answer:
-      "Email josebenjuema2005@gmail.com or WhatsApp +57 318 289 3475. LinkedIn is jose-benjumea-5167b8271 and GitHub is imJOS3. Email is best for recruiting; WhatsApp is fine for a quick first ping.",
+      "Email josebenjumea2005@gmail.com or WhatsApp +57 318 289 3475. LinkedIn is linkedin.com/in/jose-benjumea-dev and GitHub is imJOS3. Email is best for recruiting; WhatsApp is fine for a quick first ping.",
   },
   {
     id: "cv-code",

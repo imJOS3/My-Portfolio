@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import { FaGithub, FaTimes, FaExternalLinkAlt } from "react-icons/fa";
+import { trackEvent } from "../../../lib/track";
 
 export interface Project {
     title: string;
@@ -28,6 +29,11 @@ const statusLabel = (status?: Project["status"]) => {
 };
 
 const ProjectFloatWindow = ({ project, onClose }: ProjectFloatWindowProps) => {
+    useEffect(() => {
+        if (!project) return;
+        trackEvent("project_view", { project_name: project.title, project_category: project.category });
+    }, [project]);
+
     useEffect(() => {
         if (!project) return;
 
@@ -196,6 +202,7 @@ const ProjectFloatWindow = ({ project, onClose }: ProjectFloatWindowProps) => {
                                 href={project.link}
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                onClick={() => trackEvent("github_click", { link_target: "project_repo", project_name: project.title, page_section: "Projects" })}
                                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-[var(--accent-cyan)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-cyan)] shadow-[0_0_14px_color-mix(in_srgb,var(--accent-cyan)_35%,transparent)] transition hover:bg-[var(--accent-cyan)] hover:text-[var(--surface-solid)]"
                             >
                                 <FaGithub />
@@ -206,6 +213,7 @@ const ProjectFloatWindow = ({ project, onClose }: ProjectFloatWindowProps) => {
                                     href={project.demoLink}
                                     target="_blank"
                                     rel="noopener noreferrer"
+                                    onClick={() => trackEvent("demo_click", { project_name: project.title })}
                                     className="themed-btn-gradient inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold"
                                 >
                                     <FaExternalLinkAlt className="text-xs" />
